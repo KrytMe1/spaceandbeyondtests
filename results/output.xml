@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-13T11:32:22.415214" rpa="false" schemaversion="5">
+<suite id="s1" name="Spaceandbeyondtests" source="C:\Users\EcsediKristof\Documents\GitHub\spaceandbeyondtests">
+<suite id="s1-s1" name="Spaceandbeyond" source="C:\Users\EcsediKristof\Documents\GitHub\spaceandbeyondtests\spaceandbeyond.robot">
+<test id="s1-s1-t1" name="Login into space and beyond" line="7">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:22.664465" level="INFO">Opening browser 'firefox' to base url 'https://demo.testim.io/'.</msg>
+<arg>https://demo.testim.io/</arg>
+<arg>firefox</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-13T11:32:22.664009" elapsed="5.355645"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:28.020763" level="INFO">Clicking element '//*[@id="app"]/div/header/div/div[2]/ul/li/button'.</msg>
+<arg>//*[@id="app"]/div/header/div/div[2]/ul/li/button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T11:32:28.020275" elapsed="0.127156"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:28.148438" level="INFO">Typing text 'ecsedi' into text field '//*[@id="login"]/div[1]/input'.</msg>
+<arg>//*[@id="login"]/div[1]/input</arg>
+<arg>ecsedi</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T11:32:28.148027" elapsed="0.020497"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:28.169449" level="INFO">Typing text '12345678' into text field '//*[@id="login"]/div[2]/input'.</msg>
+<arg>//*[@id="login"]/div[2]/input</arg>
+<arg>12345678</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T11:32:28.169020" elapsed="0.024834"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:28.194518" level="INFO">Clicking element '//*[@id="app"]/div/section[3]/div/div[2]/div/nav/button[2]'.</msg>
+<arg>//*[@id="app"]/div/section[3]/div/div[2]/div/nav/button[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T11:32:28.194165" elapsed="0.096823"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-13T11:32:33.292485" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-13T11:32:28.291465" elapsed="5.001398"/>
+</kw>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-13T11:32:33.301599" level="INFO">${name} = HELLO, JOHN</msg>
+<var>${name}</var>
+<arg>//*[@id="app"]/div/header/div/div[2]/ul/div/button/span[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.293131" elapsed="0.008597"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-03-13T11:32:33.302618" level="INFO">${name} =  JOHN</msg>
+<var>${name}</var>
+<arg>${name}</arg>
+<arg>search_for=HELLO,</arg>
+<arg>replace_with=${EMPTY}</arg>
+<arg>count=1</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.302094" elapsed="0.000651"/>
+</kw>
+<kw name="Replace String Using Regexp" owner="String">
+<msg time="2026-03-13T11:32:33.303593" level="INFO">${name} = JOHN</msg>
+<var>${name}</var>
+<arg>${name}</arg>
+<arg>\\s+</arg>
+<arg>${EMPTY}</arg>
+<doc>Replaces ``pattern`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.303039" elapsed="0.000662"/>
+</kw>
+<kw name="Convert To Lower Case" owner="String">
+<msg time="2026-03-13T11:32:33.304343" level="INFO">${name} = john</msg>
+<var>${name}</var>
+<arg>${name}</arg>
+<doc>Converts string to lower case.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.304112" elapsed="0.000361"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${name}</arg>
+<arg>john</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.304791" elapsed="0.000354"/>
+</kw>
+<kw name="Close Browser" owner="Selenium2Library">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-13T11:32:33.305358" elapsed="2.686794"/>
+</kw>
+<status status="PASS" start="2026-03-13T11:32:22.660969" elapsed="13.332010"/>
+</test>
+<status status="PASS" start="2026-03-13T11:32:22.455017" elapsed="13.543669"/>
+</suite>
+<status status="PASS" start="2026-03-13T11:32:22.418942" elapsed="13.584034"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Spaceandbeyondtests" id="s1" pass="1" fail="0" skip="0">Spaceandbeyondtests</stat>
+<stat name="Spaceandbeyond" id="s1-s1" pass="1" fail="0" skip="0">Spaceandbeyondtests.Spaceandbeyond</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
